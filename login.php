@@ -1,0 +1,42 @@
+<?php
+$error = "";
+
+if($_SERVER["REQUEST_METHOD"] == "POST"){
+
+    $correo = $_POST['correo'];
+    $password = $_POST['password'];
+
+    if($correo == "admin@tony.com" && $password == "1234"){
+        header("Location: dashboard.php");
+        exit();
+    } else {
+        $error = "Correo o contraseña incorrectos";
+    }
+}
+?>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="login-box">
+    <h2>Iniciar Sesión</h2>
+
+    <?php if($error != "") echo "<p style='color:red;'>$error</p>"; ?>
+
+    <form method="POST">
+        <input type="email" name="correo" placeholder="Correo" required>
+        <input type="password" name="password" placeholder="Contraseña" required>
+        <button type="submit">Entrar</button>
+    </form>
+	<br><br>
+<a href="registro.php">¿No tienes cuenta? Regístrate</a>
+</div>
+
+</body>
+</html>
