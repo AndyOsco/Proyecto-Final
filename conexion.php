@@ -1,8 +1,8 @@
 <?php
 $host = "localhost";
 $user = "dev_user";
-$pass = "2005";
-$db = "tonydiecisiete";
+$pass = "1234";
+$db = "Tony17";
 
 $conn = new mysqli($host, $user, $pass, $db);
 
