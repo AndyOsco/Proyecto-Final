@@ -9,7 +9,7 @@
 <body>
 
 <header class="header-principal">
-    <h1>Papelería Tony</h1>
+    <h1>Papelería Tony 17</h1>
 
     <nav>
         <a href="#inicio">Inicio</a>
