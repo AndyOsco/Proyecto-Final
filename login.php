@@ -48,7 +48,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
 <body>
 
 <div class="login-box">
-    <h2>Iniciar Sesión</h2>
+    <h2>Panel Admin Andres</h2>
 
     <?php
     if($error != ""){
